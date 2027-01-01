@@ -381,16 +381,7 @@
     "experimental.show": false
   },
   "title_bar": {
-    "show_branch_status_icon": false,
-    "show_branch_name": true,
-    "show_worktree_name": true,
-    "show_project_items": true,
-    "show_onboarding_banner": false,
-    "show_sign_in": true,
-    "show_user_menu": true,
-    "show_user_picture": true,
-    "show_menus": false,
-    "button_layout": "platform_default"
+    "show": "never"
   },
   "tab_bar": {
     "show": true,
@@ -490,14 +481,5 @@
     "mode": "subtle",
     "allow_data_collection": "no"
   },
-  "agent_servers": {
-    "opencode": {
-      "default_config_options": {
-        "effort": "max",
-        "mode": "plan",
-        "model": "opencode/deepseek-v4-flash-free"
-      },
-      "type": "registry"
-    }
-  }
+  "agent_servers": {}
 }

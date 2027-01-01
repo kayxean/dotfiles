@@ -25,7 +25,7 @@ hl.bind("SUPER + I", hl.dsp.exec_cmd("uwsm-app -- helium-browser --incognito"))
 hl.bind("SUPER + F", hl.dsp.exec_cmd("uwsm-app -- nautilus --new-window"))
 hl.bind("SUPER + U", hl.dsp.exec_cmd("uwsm-app -- easyeffects"))
 hl.bind("SUPER + C", hl.dsp.exec_cmd("uwsm-app -- celluloid"))
-hl.bind("SUPER + K", hl.dsp.exec_cmd("uwsm-app -- obs"))
+hl.bind("SUPER + K", hl.dsp.exec_cmd("uwsm-app -- kid3-qt"))
 
 hl.bind("SUPER + M", hl.dsp.exec_cmd("uwsm-app -- mixxx"))
 hl.bind("SUPER + E", hl.dsp.exec_cmd("uwsm-app -- zeditor"))
@@ -46,8 +46,10 @@ hl.bind("SUPER + X", hl.dsp.exec_cmd("uwsm-app -- helium-browser --app='https://
 hl.bind("SUPER + D", hl.dsp.exec_cmd("uwsm-app -- discord"))
 hl.bind("SUPER + G", hl.dsp.exec_cmd("uwsm-app -- helium-browser --app='https://github.com'"))
 
-hl.bind("SUPER + Q", hl.dsp.exec_cmd("uwsm-app -- helium-browser --app='https://figma.com'"))
-hl.bind("SUPER + S", hl.dsp.exec_cmd("uwsm-app -- helium-browser --app='https://open.spotify.com'"))
+hl.bind("SUPER + Q", hl.dsp.exec_cmd("uwsm-app -- obs"))
+
+hl.bind("SUPER + ALT + F", hl.dsp.exec_cmd("uwsm-app -- helium-browser --app='https://figma.com'"))
+hl.bind("SUPER + ALT + S", hl.dsp.exec_cmd("uwsm-app -- helium-browser --app='https://open.spotify.com'"))
 
 hl.bind("SUPER + Y", hl.dsp.exec_cmd("uwsm-app -- helium-browser --app='https://youtube.com?hl=en&gl=US'"))
 hl.bind("SUPER + ALT + Y", hl.dsp.exec_cmd("uwsm-app -- helium-browser --app='https://youtube.com?hl=en&gl=US' --incognito"))
